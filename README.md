@@ -3,9 +3,9 @@
   <img src="assets/header-light.svg" alt="Julio Lozano. Backend, APIs and applied ML. Madrid." width="100%">
 </picture>
 
-I am a junior IT consultant at Management Solutions in Madrid. I studied Computer Engineering at the
-Pontifical University of Salamanca and Web Engineering at UPM, and I come from La Línea de la
-Concepción, in Cádiz.
+I am a junior IT consultant at Management Solutions in Madrid. I have a Computer Engineering degree
+from the Pontifical University of Salamanca, followed by master's studies in Web Engineering at UPM.
+You can reach me on [LinkedIn](https://www.linkedin.com/in/julio-javier-lozano-dur%C3%A1n-ab9012198/).
 
 Most of what you will find here is backend work: APIs, data models, and putting a model where it is
 useful while keeping the arithmetic in ordinary code.
@@ -37,5 +37,3 @@ subscriptions. Java, Quarkus, Vaadin, PostgreSQL.
 | [football-tracker-android](https://github.com/juliojlozano/football-tracker-android) | Fixtures and teams, with a search history in Firestore | Java, Android |
 | [tienda-virtual](https://github.com/juliojlozano/tienda-virtual) | Shop with cart, stock and an admin area | ASP.NET Core, SQLite |
 | [ufo-game](https://github.com/juliojlozano/ufo-game) | Browser game with accounts and a leaderboard | Angular |
-
-Older coursework is on my student account, [Juliojld12](https://github.com/Juliojld12).
